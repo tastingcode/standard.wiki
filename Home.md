@@ -7,7 +7,7 @@
 ✅ Admin <br>
 ## [3. Technical Issue](https://github.com/wiseitree/standard/wiki/3.-Technical-Issue)
 ✅ 동시 주문 처리하기 <br>
-✅ 카테고리는 DB로 관리할 필요가 있는가 <br>
+✅ 카테고리를 DB로 관리 할 필요가 있는가 <br>
 ## 4. Presentation
 - presentation
 ## 📝 Rule
