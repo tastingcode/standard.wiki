@@ -1,4 +1,4 @@
-## commit convention
+### commit convention
 ✅ 기본적으로 커밋 메시지는 제목 / 본문 / 관련이슈로 구분한다. <br>
 ✅ feat : 새로운 기능 추가 <br>
 ✅ fix : 버그 수정 <br>
