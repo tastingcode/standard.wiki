@@ -19,6 +19,9 @@
 ## Git-Flow 브랜치 전략
 ![image](https://github.com/wiseitree/standard/assets/104662806/29d4b99b-9a63-426e-a858-dac28408aafa)
  <br>
+ <br>
+ <br>
+ <br>
 ✅ master : 베포 단계에 출시될 수 있는 브랜치 <br>
 ✅ develop : 개발이 끝난 버전을 개발하는 브랜치 <br>
 ✅ feature : 기능을 개발하는 브랜치 <br>
