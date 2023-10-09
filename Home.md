@@ -1,8 +1,10 @@
 ## [1. Architecture](https://github.com/wiseitree/standard/wiki/1.-Architecture)
-✅ Domain 
-✅ ERD
+✅ Domain <br>
+✅ ERD <br>
 ## 2. UseCase
-- UseCase
+✅ Member <br>
+✅ Item <br>
+✅ Admin <br>
 ## 3. Technical Issue
 - 기능
 ## 4. Presentation
