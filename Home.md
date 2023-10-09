@@ -1,9 +1,12 @@
-## ✅ Project Information
+## ✅ 1. Architecture
 - Info
-## ✅ ERD
+## ✅ 2. UseCase
 - ERD
-## ✅ 주요 기능
+## ✅ 3. Technical Issue
 - 기능
+## ✅ 4. Presentation
+- presentation
+## Rule
 
 
 
