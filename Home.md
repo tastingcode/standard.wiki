@@ -6,7 +6,7 @@
 - 기능
 ## ✅ 4. Presentation
 - presentation
-## Rule
+## 📝 Rule
 
 
 
