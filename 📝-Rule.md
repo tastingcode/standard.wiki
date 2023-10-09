@@ -14,6 +14,14 @@
 ✅ 한줄에 최대 72자를 넘기지 않고 제목과 구분되기 위해 한칸 띄워 작성한다. <br>
 ✅ 선택사항 이므로 모든 커밋에 꼬리말을 작성할 필요는 없다. <br>
 ✅ 이슈번호를 적는다. 여러개 적어도 상관 없다. <br>
+
 ---
 ## Git-Flow 브랜치 전략
+![image](https://github.com/wiseitree/standard/assets/104662806/29d4b99b-9a63-426e-a858-dac28408aafa)
+✅ master : 베포 단계에 출시될 수 있는 브랜치 <br>
+✅ develop : 개발이 끝난 버전을 개발하는 브랜치 <br>
+✅ feature : 기능을 개발하는 브랜치 <br>
+✅ release : 베포 버전을 준비하는 브랜치 <br>
+✅ hotfix : 베포 버전에서 발생한 버그를 수정 하는 브랜치 <br>
+✅ issue/* : issue를 나누어서 개발에 적용하는 브랜치 <br>
 
