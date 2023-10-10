@@ -11,7 +11,8 @@
 ## 4. Presentation
 - presentation
 ## 📝 Rule
-
+✅ 커밋 컨벤션
+✅ Git-Flow 브랜치 전략
 
 
 
