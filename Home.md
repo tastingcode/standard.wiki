@@ -1,15 +1,19 @@
 ## [1. Architecture](https://github.com/wiseitree/standard/wiki/1.-Architecture)
 ✅ Domain <br>
 ✅ ERD <br>
+
 ## [2. UseCase](https://github.com/wiseitree/standard/wiki/2.-UseCase)
 ✅ Member <br>
 ✅ Item <br>
 ✅ Admin <br>
+
 ## [3. Technical Issue](https://github.com/wiseitree/standard/wiki/3.-Technical-Issue)
 ✅ 동시 주문 처리하기 <br>
 ✅ 카테고리를 DB로 관리 할 필요가 있는가 <br>
+
 ## 4. Presentation
-- presentation
+✅ presentation <br>
+
 ## 📝 Rule
 ✅ 커밋 컨벤션 <br>
 ✅ Git-Flow 브랜치 전략 <br>
