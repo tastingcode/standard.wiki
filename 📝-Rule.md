@@ -27,3 +27,4 @@
 ✅ hotfix : 베포 버전에서 발생한 버그를 수정 하는 브랜치 <br>
 ✅ issue/* : issue를 나누어서 개발에 적용하는 브랜치 <br>
 
+Reference : [우아한 형제들 기술블로그 : Git-flow](https://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html)
