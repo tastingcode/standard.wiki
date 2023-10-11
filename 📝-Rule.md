@@ -1,4 +1,4 @@
-✅ ## 커밋 컨벤션
+## ✅ 커밋 컨벤션
 📝 기본적으로 커밋 메시지는 제목 / 본문 / 관련이슈로 구분한다. <br>
 📝 feat : 새로운 기능 추가 <br>
 📝 fix : 버그 수정 <br>
@@ -16,7 +16,8 @@
 📝 이슈번호를 적는다. 여러개 적어도 상관 없다. <br>
 
 ---
-✅ ## Git-Flow 브랜치 전략
+
+## ✅ Git-Flow 브랜치 전략
 ![image](https://github.com/wiseitree/standard/assets/104662806/29d4b99b-9a63-426e-a858-dac28408aafa)
  <br>
  <br>
