@@ -14,7 +14,7 @@
 ## [4. Presentation](https://github.com/wiseitree/standard/wiki/4.-Presentation)
 ✅ presentation <br>
 
-## [📎 Rule](https://github.com/wiseitree/standard/wiki/%F0%9F%93%9D-Rule)
+## [📝 Rule](https://github.com/wiseitree/standard/wiki/%F0%9F%93%9D-Rule)
 ✅ 커밋 컨벤션 <br>
 ✅ Git-Flow 브랜치 전략 <br>
 
