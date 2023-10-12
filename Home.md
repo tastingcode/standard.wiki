@@ -12,7 +12,8 @@
 ✅ 카테고리를 어떻게 관리할 것인가? <br>
 
 ## [4. Presentation](https://github.com/wiseitree/standard/wiki/4.-Presentation)
-✅ presentation <br>
+✅ Admin <br>
+✅ Member <br>
 
 ## [📝 Rule](https://github.com/wiseitree/standard/wiki/%F0%9F%93%9D-Rule)
 ✅ 커밋 컨벤션 <br>
