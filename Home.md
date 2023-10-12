@@ -10,6 +10,7 @@
 ## [3. Technical Issue](https://github.com/wiseitree/standard/wiki/3.-Technical-Issue)
 ✅ 동시 주문 처리하기 <br>
 ✅ 카테고리를 어떻게 관리할 것인가? <br>
+✅ 페이징 처리 재사용하기 <br>
 
 ## [4. Presentation](https://github.com/wiseitree/standard/wiki/4.-Presentation)
 ✅ Admin <br>
