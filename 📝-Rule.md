@@ -18,7 +18,7 @@
 ---
 
 ## ✅ Git-Flow 브랜치 전략
-![image](https://github.com/wiseitree/standard/assets/104662806/29d4b99b-9a63-426e-a858-dac28408aafa)
+![image](https://github.com/tastingcode/standard/assets/104662806/29d4b99b-9a63-426e-a858-dac28408aafa)
  <br>
  <br>
 📝 master : 베포 단계에 출시될 수 있는 브랜치 <br>
